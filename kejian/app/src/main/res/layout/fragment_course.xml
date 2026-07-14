@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:app="http://schemas.android.com/apk/res-auto"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:background="#F5F5F5">
+
+    <!-- 背景区域 -->
+    <FrameLayout
+            android:id="@+id/background_container"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/bg_dashed"
+            android:clickable="true">
+
+        <TextView
+                android:id="@+id/tv_placeholder"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="点击设置背景"
+                android:textSize="16sp"
+                android:textColor="#999999" />
+
+        <FrameLayout
+                android:id="@+id/crop_overlay"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_crop_overlay"
+                android:visibility="gone" />
+
+        <com.github.chrisbanes.photoview.PhotoView
+                android:id="@+id/iv_background"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- 周次导航（移到背景外面） -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:gravity="center_vertical">
+
+        <TextView
+                android:id="@+id/btn_prev_week"
+                android:layout_width="55dp"
+                android:layout_height="32dp"
+                android:text=" ← "
+                android:textSize="18sp"
+                android:textColor="#212121"
+                android:background="#F5F5F5"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true" />
+
+        <TextView
+                android:id="@+id/tv_week_title"
+                android:layout_width="wrap_content"
+                android:layout_height="55dp"
+                android:gravity="center"
+                android:text="第 1 周"
+                android:textSize="13sp"
+                android:textColor="#212121"
+                android:background="#F5F5F5"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp" />
+
+        <TextView
+                android:id="@+id/btn_next_week"
+                android:layout_width="55dp"
+                android:layout_height="32dp"
+                android:text=" -> "
+                android:textSize="18sp"
+                android:textColor="#212121"
+                android:background="#F5F5F5"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true" />
+
+        <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+        <Button
+                android:id="@+id/btn_setting"
+                android:layout_width="84dp"
+                android:layout_height="36dp"
+                android:text="设置"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#616161"
+                android:minWidth="0dp"
+                android:singleLine="true"
+                android:layout_marginStart="6dp" />
+
+        <Button
+                android:id="@+id/btn_import"
+                android:layout_width="84dp"
+                android:layout_height="36dp"
+                android:text="导入"
+                android:textSize="14sp"
+                android:textColor="#212121"
+                android:backgroundTint="#F3E5F5"
+                android:minWidth="0dp"
+                android:singleLine="true"
+                android:layout_marginStart="4dp" />
+
+    </LinearLayout>
+
+    <!-- 星期指示器 -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_1"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="一"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_2"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="二"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_3"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="三"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_4"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="四"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_5"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="五"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_6"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="六"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView android:id="@+id/day_7"
+                  android:layout_width="48dp" android:layout_height="32dp"
+                  android:gravity="center" android:text="日"
+                  android:textSize="11sp" android:textColor="#757575"
+                  android:background="@drawable/bg_day_oval" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_schedule"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingStart="1dp"
+            android:paddingEnd="1dp"
+            android:clipToPadding="false"
+            android:layout_marginHorizontal="4dp" />
+
+</LinearLayout>

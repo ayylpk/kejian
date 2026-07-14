@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple circle placeholder icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"/>
+    <!-- Letter "K" mark -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M43,38v32M43,54l14,-12M43,54l14,13"
+        android:strokeWidth="3.5"
+        android:strokeColor="#2196F3"
+        android:strokeLineCap="round"/>
+</vector>

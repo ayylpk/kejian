@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- 顶栏 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:background="#1976D2" />
+
+    <!-- 新增按钮行 —— 右上角 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btn_add_reminder"
+            android:layout_width="72dp"
+            android:layout_height="40dp"
+            android:text="+ 新增"
+            android:textSize="9sp"
+            android:textColor="#212121"
+            android:backgroundTint="#F3E5F5" />
+    </LinearLayout>
+
+    <!-- 卡片容器 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_reminders"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

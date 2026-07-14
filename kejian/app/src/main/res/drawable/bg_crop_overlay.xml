@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 半透明遮罩 -->
+    <item>
+        <shape>
+            <solid android:color="#80000000" />
+        </shape>
+    </item>
+    <!-- 中间透明区域 -->
+    <item>
+        <shape>
+            <solid android:color="#00000000" />
+            <stroke
+                    android:width="2dp"
+                    android:color="#FFFFFF"
+                    android:dashWidth="6dp"
+                    android:dashGap="4dp" />
+        </shape>
+        <size
+                android:width="200dp"
+                android:height="150dp" />
+    </item>
+</layer-list>

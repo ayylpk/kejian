@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:app="http://schemas.android.com/apk/res-auto"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:orientation="vertical"
+              android:padding="20dp">
+
+    <!-- 标题 -->
+    <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="新增考试"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginBottom="16dp" />
+
+    <!-- 课程名 -->
+    <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="课程名">
+
+        <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_dialog_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:maxLines="1" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 日期：年 月 日（三个输入框，默认显示当前日期） -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="日期 "
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:gravity="center_vertical" />
+
+        <!-- 年 -->
+        <EditText
+                android:id="@+id/et_dialog_year"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="2026"
+                android:inputType="number"
+                android:background="@drawable/border_input"
+                android:padding="10dp"
+                android:textSize="14sp" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp" />
+
+        <!-- 月 -->
+        <EditText
+                android:id="@+id/et_dialog_month"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="06"
+                android:inputType="number"
+                android:background="@drawable/border_input"
+                android:padding="10dp"
+                android:textSize="14sp" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp" />
+
+        <!-- 日 -->
+        <EditText
+                android:id="@+id/et_dialog_day"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="01"
+                android:inputType="number"
+                android:background="@drawable/border_input"
+                android:padding="10dp"
+                android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- 时间：时 分 -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="时间 "
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:gravity="center_vertical" />
+
+        <!-- 时 -->
+        <EditText
+                android:id="@+id/et_dialog_hour"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:hint="00"
+                android:inputType="number"
+                android:background="@drawable/border_input"
+                android:padding="10dp"
+                android:textSize="14sp" />
+
+        <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=":"
+                android:paddingStart="2dp"
+                android:paddingEnd="2dp" />
+
+        <!-- 分 -->
+        <EditText
+                android:id="@+id/et_dialog_minute"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="00"
+                android:inputType="number"
+                android:background="@drawable/border_input"
+                android:padding="10dp"
+                android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- 地点 -->
+    <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:hint="地点（如 校本部 B305）">
+
+        <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_dialog_location"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:maxLines="1" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 按钮 -->
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+        <Button
+                android:id="@+id/btn_dialog_cancel"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="取消"
+                android:textColor="#666666" />
+
+        <Button
+                android:id="@+id/btn_dialog_confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="确定"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/btn_add_background"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

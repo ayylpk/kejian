@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Kejian" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 修复闪屏 -->
+        <item name="android:windowBackground">#F5F5F5</item>
+        <item name="android:colorBackground">#F5F5F5</item>
+        <!-- 基础色 -->
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#212121</item>
+        <item name="colorPrimary">#1976D2</item>
+        <!-- 修复输入框/筛选器边框和提示字太浅 -->
+        <item name="colorOutline">#616161</item>
+        <item name="colorOnSurfaceVariant">#616161</item>
+    </style>
+
+    <style name="Theme.Kejian" parent="Base.Theme.Kejian"/>
+
+    <!-- 底部导航栏选中指示器：轻灰透明，不抢眼 -->
+    <style name="BottomNavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#1A424242</item>
+        <item name="android:width">64dp</item>
+        <item name="android:height">32dp</item>
+    </style>
+</resources>
